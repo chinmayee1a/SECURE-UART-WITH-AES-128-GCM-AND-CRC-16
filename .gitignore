@@ -1,0 +1,12 @@
+/genus_out/
+/cov_work/
+/xcelium.d/
+/INCA_libs/
+/obj_dir/
+*.log
+*.log.*
+*.vcd
+*.fst
+*.shm/
+*_mapped.v
+*_mapped.sdc
